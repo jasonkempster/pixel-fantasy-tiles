@@ -7,7 +7,9 @@
     "files": [
         "README.md",
         "tiles.g.jres",
-        "tiles.g.ts"
+        "tiles.g.ts",
+        "images.g.jres",
+        "images.g.ts"
     ],
     "supportedTargets": [
         "arcade"
