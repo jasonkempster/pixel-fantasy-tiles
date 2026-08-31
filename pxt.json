@@ -1,6 +1,6 @@
 {
     "name": "pixel-fantasy-tiles",
-    "description": "world tiles for MakeCode Arcade",
+    "description": "pf tiles for MakeCode Arcade",
     "dependencies": {
         "device": "*"
     },
